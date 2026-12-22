@@ -1,1 +1,14 @@
-"Base project file" 
+On branch master
+Your branch is up to date with 'origin/master'.
+
+You are currently cherry-picking commit 499a6e6.
+  (all conflicts fixed: run "git cherry-pick --continue")
+  (use "git cherry-pick --skip" to skip this patch)
+  (use "git cherry-pick --abort" to cancel the cherry-pick operation)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   base.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
